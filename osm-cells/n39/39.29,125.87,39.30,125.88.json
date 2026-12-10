@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.29,"west":125.87,"north":39.3,"east":125.88},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10309755634",39.29002,125.87796,"","amenity/bus_station"],["way/722877952",39.29067,125.87985,"","man_made/bridge"]]}

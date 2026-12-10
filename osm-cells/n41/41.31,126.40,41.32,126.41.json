@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.31,"west":126.4,"north":41.32,"east":126.41},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2661557894",41.3184,126.40403,"림토","public_transport/stop_position"],["way/260637462",41.31853,126.40388,"","public_transport/station"]]}

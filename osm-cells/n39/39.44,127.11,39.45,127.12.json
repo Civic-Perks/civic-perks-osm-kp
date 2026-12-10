@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.44,"west":127.11,"north":39.45,"east":127.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1885284605",39.44833,127.1162,"미둔","public_transport/station"],["way/975965952",39.44834,127.11597,"","public_transport/platform"]]}

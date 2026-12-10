@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.2,"west":125.85,"north":39.21,"east":125.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8648355251",39.2035,125.85847,"배산동","highway/bus_stop"],["way/1050209427",39.20587,125.85735,"배산중학교","amenity/school"]]}

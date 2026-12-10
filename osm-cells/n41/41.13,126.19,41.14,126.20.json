@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.13,"west":126.19,"north":41.14,"east":126.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1028535684",41.13368,126.19917,"","amenity/parking"],["node/14324928245",41.13423,126.1987,"集安","public_transport/stop_position"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.11,"west":129.4,"north":42.12,"east":129.41},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1932722192",42.11123,129.40913,"신참","public_transport/station"],["way/839524222",42.11124,129.40928,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.27,"west":127.65,"north":40.28,"east":127.66},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/526450629",40.27865,127.65456,"","amenity/townhall"],["node/5119396054",40.27913,127.65529,"","historic/memorial"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.18,"west":128.51,"north":40.19,"east":128.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/427193901",40.18627,128.51259,"","public_transport/platform"],["node/4264340987",40.1864,128.51295,"거산","public_transport/stop_position"]]}

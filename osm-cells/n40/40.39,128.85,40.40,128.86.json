@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.39,"west":128.85,"north":40.4,"east":128.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1907378798",40.39285,128.85561,"신단천","railway/station"],["way/427356401",40.39888,128.85465,"신단천중학교","amenity/school"]]}

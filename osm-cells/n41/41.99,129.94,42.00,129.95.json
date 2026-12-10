@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.99,"west":129.94,"north":42,"east":129.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/544834033",41.9929,129.9493,"","public_transport/platform"],["node/4266222159",41.99291,129.94935,"사구","public_transport/stop_position"]]}

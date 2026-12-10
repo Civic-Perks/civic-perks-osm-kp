@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.25,"west":126.33,"north":40.26,"east":126.34},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1905588759",40.25148,126.33315,"초상","public_transport/station"],["way/1581366361",40.25163,126.33321,"","public_transport/platform"]]}

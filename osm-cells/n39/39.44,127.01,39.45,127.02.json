@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.44,"west":127.01,"north":39.45,"east":127.02},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/977705500",39.44375,127.01311,"","public_transport/platform"],["node/2926084051",39.44382,127.01275,"팔흥","public_transport/station"]]}
